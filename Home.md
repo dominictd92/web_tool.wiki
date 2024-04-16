@@ -54,12 +54,13 @@ it production level will take time. For what's to come, review the [Roadmap](htt
 
 Here is a list of a few things that are still to come for the entire project:
 
-- Create an icon.
-- Set up logging for the application.
 - Fill test website. 
 - Set up Python tests for all functions. 
 - New tool for getting all links, images, etc. from the website.
 - Style (continuous goal)
+- Update support for other operating systems
+  - For X11 systems, update to bind to scroll <Button-4> and <Button-5>, and you need to divide event.delta by 120
+  - Enable mouse wheel scrolling within text fields
 
 ### Tool Options
 The Webmapper will have the following options: 
