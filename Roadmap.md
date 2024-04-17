@@ -1,6 +1,6 @@
 ***Currently sporadically in development***
 
-There are a list of things I come up with regularly to make the application better. This list will be updated as I consider more options to include in the project. This project may not be a production-level project, but I hope to make it as good as it can be over time.
+This is a list of all upcoming updates and issues to be resolved. I will not be using the issues tab because it is not expected to exceed a manageable amount that can simply be noted in here. 
 
 # Upcoming Updates
 
@@ -46,4 +46,5 @@ There are a list of things I come up with regularly to make the application bett
 * Remove "Refresh Location" button
 * Complete "Clear Log" functionality
 * Complete "Delete Log" functionality
+* Issue: The information on the Admin tab is in an irregular position and scrollable
 
