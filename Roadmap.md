@@ -1,26 +1,25 @@
 ***Currently sporadically in development***
 
-There are a list of things I come up with regularly to make the application better. Since I'm just learning Python beyond the "Hello World" level, there's a lot of time between major updates, especially since I'm horrible with configuring these and some packages don't have good documentation. In either case here:
+There are a list of things I come up with regularly to make the application better. This list will be updated as I consider more options to include in the project. This project may not be a production-level project, but I hope to make it as good as it can be over time.
 
 # Upcoming Updates
 
 ## General
 
-### Betterment
+* Change behavior when http requests return codes outside of 200
+* Allow resizing of text fields and automatic resizing of all objects when resizing the window
+* Allow each tab to have savable configurations where applicable
+* Allow the text size to be configurable
+* Allow CollapsibleFrames to start as collapsed
+* Setup the install script to simplify install command
+* Create a better icon
 
-* Change behavior when request return codes outside of 200
-* Allow each tab to has savable configurations where applicable
-* Allow for text inputs and general Tkinter Frames to be resized (relative to styling)
+## Long term
 
-### Project Health
-
-* Setup Python tests
-
-### Long term
-
-* Learn and utilize professional standards
-* Ensure styling is on par with today's applications
-* Develop tests and upgrade test site to be robust
+* Learn and utilize professional standards (i.e. naming, project structure, .etc)
+* Implement better libraries, data structures, and algorithms where applicable
+* Ensure styling is on par with today's applications for Windows and Mac OS
+* Develop python tests and upgrade test site to be robust
 
 ## Webscrapper
 
@@ -39,9 +38,12 @@ There are a list of things I come up with regularly to make the application bett
 * Ensure consistent use for http or https based on initial url
 * Options:
   * Build off of another file/the current file
-  * Modify timeout configurations similar to Webscrapper
+  * Allow timeout configurations (similar to Webscrapper)
   * Start with a different URL than the home/base url
 
 ## Admin
 
-* Complete logging functionality
+* Remove "Refresh Location" button
+* Complete "Clear Log" functionality
+* Complete "Delete Log" functionality
+
