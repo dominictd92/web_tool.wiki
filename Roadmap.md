@@ -2,10 +2,11 @@
 
 This is a list of all upcoming updates and issues to be resolved. I will not be using the issues tab because it is not expected to exceed a manageable amount that can simply be noted in here. 
 
-# Upcoming Updates
+# Updates
 
 ## General
 
+* Create a version # for reference of stability, issues, and updates
 * Change behavior when http requests return codes outside of 200
 * Allow resizing of text fields and automatic resizing of all objects when resizing the window
 * Allow each tab to have savable configurations where applicable
@@ -46,5 +47,9 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 * Remove "Refresh Location" button
 * Complete "Clear Log" functionality
 * Complete "Delete Log" functionality
-* Issue: The information on the Admin tab is in an irregular position and scrollable
 
+# Issues 
+
+## Admin Tab
+
+* The information on the Admin tab is in an irregular position and scrollable
