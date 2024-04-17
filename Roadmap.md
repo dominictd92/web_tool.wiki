@@ -11,7 +11,6 @@ There are a list of things I come up with regularly to make the application bett
 * Change behavior when request return codes outside of 200
 * Allow each tab to has savable configurations where applicable
 * Allow for text inputs and general Tkinter Frames to be resized (relative to styling)
-* Allow users to save exported files at specific places and names
 
 ### Project Health
 
