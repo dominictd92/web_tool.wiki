@@ -13,6 +13,7 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 * Allow the text size to be configurable
 * Allow CollapsibleFrames to start as collapsed
 * Setup the install script to simplify install command
+* Change the installation process to specify configurations like logging level, installation location, .etc
 * Create a better icon
 
 ## Long term
