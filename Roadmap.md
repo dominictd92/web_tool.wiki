@@ -1,4 +1,4 @@
-***Currently not in development but updates may come at a later date***
+***Currently sporadically in development***
 
 There are a list of things I come up with regularly to make the application better. Since I'm just learning Python beyond the "Hello World" level, there's a lot of time between major updates, especially since I'm horrible with configuring these and some packages don't have good documentation. In either case here:
 
