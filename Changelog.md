@@ -1,5 +1,3 @@
-# Changelog
-
 ### Change [48324a82022a647002bb3ff2962a5446ec729516](https://github.com/dominictd92/web_tool/commit/48324a82022a647002bb3ff2962a5446ec729516)
 
 Date: 4/16/2024 
