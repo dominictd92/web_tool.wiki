@@ -15,6 +15,7 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 * Setup the install script to simplify install command
 * Change the installation process to specify configurations like logging level, installation location, .etc
 * Create a better icon
+* Create a new tool (Webwriter) - Create simple things (i.e. tables, lists, .etc) with a template to build those faster, and provide the user with the html for it to simply copy/paste(/test maybe)
 
 ## Long term
 
@@ -26,11 +27,13 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 ## Webscrapper
 
 * Options:
-  * Sort output displayed and exported
+  * Sort results displayed and/or exported
   * Maintain history across uses until user clears it
   * Specify tags to search
   * Restrict urls search based on a term
   * Display the full tag the found item is enclosed within
+  * Ignore directory
+  * Check with case sensitivity
 
 ## Webmapper
 
