@@ -15,7 +15,11 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 * Setup the install script to simplify install command
 * Change the installation process to specify configurations like logging level, installation location, .etc
 * Create a better icon
-* Create a new tool (Webwriter) - Create simple things (i.e. tables, lists, .etc) with a template to build those faster, and provide the user with the html for it to simply copy/paste(/test maybe)
+* Create a new tool (Webwriter) - Generate html tagsRemove repetitive creation of html tags with a template to build those faster, and provide the user with the html for it to simply copy/paste(/test maybe). Initial idea: 
+  * Select an excel file to import with all specific text, links, sources, .etc
+  * Select object (table, list, etc) to create
+  * Enter style and other attributes applied for the specific tab (table, tr, td, li, ul, etc)
+  * Select where the text, links, sources go within the tags based on the columns
 
 ## Long term
 
