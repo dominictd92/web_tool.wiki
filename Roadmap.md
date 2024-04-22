@@ -1,8 +1,6 @@
 ***Currently sporadically in development***
 
-This is a list of all upcoming updates and issues to be resolved. I will not be using the issues tab because it is not expected to exceed a manageable amount that can simply be noted in here. 
-
-# Updates
+This is a list of all upcoming updates and issues to be resolved. I will not be using the issues tab because the number of issues is not expected to exceed a manageable amount that can simply be noted here. 
 
 ## General
 
