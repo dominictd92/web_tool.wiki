@@ -57,6 +57,8 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 * Remove "Refresh Location" button
 * Complete "Clear Log" functionality
 * Complete "Delete Log" functionality
+* Options: 
+  * When delete the log file on close/open
 
 # Issues 
 
