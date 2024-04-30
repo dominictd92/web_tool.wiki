@@ -1,3 +1,22 @@
+### Change [35cfe3f0286eecf4e1f9197f9b98c1e4fb8c47b7](https://github.com/dominictd92/web_tool/commit/35cfe3f0286eecf4e1f9197f9b98c1e4fb8c47b7)
+
+Date: 4/30/2024 
+
+Author: dominictd92
+
+Changes:
+- Removed Refresh Log button of Admin screen
+- Changed automatic size of Admin tab
+- Updated imports to reorder them and import exact functions and variables
+- Used f'String' in place of str.format
+- Used Tkinter Entry in place of ttk Entry
+- Allowed a Webscrapper search file to be uploaded to the default directory
+- Ensure the Webscrapper looks in the application directory for the search file. 
+- Broken Hint and fixed it in the following commit
+- Fixed the Webscrapper case-sensitive option that was not working (in the second followed commit)
+- Completed the Clear, Delete, and Open log functionality
+
+
 ### Change [48324a82022a647002bb3ff2962a5446ec729516](https://github.com/dominictd92/web_tool/commit/48324a82022a647002bb3ff2962a5446ec729516)
 
 Date: 4/16/2024 
