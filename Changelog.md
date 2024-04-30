@@ -15,6 +15,7 @@ Changes:
 - Broken Hint and fixed it in the following commit
 - Fixed the Webscrapper case-sensitive option that was not working (in the second followed commit)
 - Completed the Clear, Delete, and Open log functionality
+- Ensured the CollapsibleFrames start as collapsed within the parent. (Going to look at ways to allow for it to be done in the widget)
 
 
 ### Date: 4/16/2024 
