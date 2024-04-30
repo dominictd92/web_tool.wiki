@@ -1,4 +1,4 @@
-***Currently sporadically in development***
+***Status: Sporadically in development***
 
 This is a list of all upcoming updates and issues to be resolved. I will not be using the issues tab because the number of issues is not expected to exceed a manageable amount that can simply be noted here. 
 
@@ -9,11 +9,10 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 * Allow resizing of text fields and automatic resizing of all objects when resizing the window
 * Allow each tab to have savable configurations where applicable
 * Allow the text size to be configurable
-* Allow CollapsibleFrames to start as collapsed
+* Update the CollapsibleFrame, adding a parameter to start collapsed
 * Setup the install script to simplify install command
 * Change the installation process to specify configurations like logging level, installation location, .etc
 * Create a better icon and use icon for app header and Windows Taskbar
-* Utilize f'String' rather than string.format(...) where possible
 * Create a new tool (Webwriter) - Generate html tagsRemove repetitive creation of html tags with a template to build those faster, and provide the user with the html for it to simply copy/paste(/test maybe). Initial idea: 
   * Select an excel file to import with all specific text, links, sources, .etc
   * Select object (table, list, etc) to create
@@ -37,7 +36,6 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
   * Restrict urls search based on a term
   * Display the full tag the found item is enclosed within
   * Ignore directory
-  * Check with case sensitivity
 
 ## Webmapper
 
@@ -54,14 +52,12 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 
 ## Admin
 
-* Remove "Refresh Location" button
-* Complete "Clear Log" functionality
-* Complete "Delete Log" functionality
 * Options: 
-  * When delete the log file on close/open
+  * Delete the log file on close/open
+  * Start/Stop logging altogether (to be saved when reloading the application)
 
 # Issues 
 
 ## Admin Tab
 
-* The frame of the Admin tab is in an irregular position and scrollable when it is unnecessary to be. 
+* Related to above, any tabs can still be over-scrolled (for lack of better words) when the window is expanded too much.  
