@@ -1,6 +1,6 @@
-### Change [35cfe3f0286eecf4e1f9197f9b98c1e4fb8c47b7](https://github.com/dominictd92/web_tool/commit/35cfe3f0286eecf4e1f9197f9b98c1e4fb8c47b7)
+### Date: 4/30/2024 
 
-Date: 4/30/2024 
+Change [35cfe3f0286eecf4e1f9197f9b98c1e4fb8c47b7](https://github.com/dominictd92/web_tool/commit/35cfe3f0286eecf4e1f9197f9b98c1e4fb8c47b7)
 
 Author: dominictd92
 
@@ -17,9 +17,9 @@ Changes:
 - Completed the Clear, Delete, and Open log functionality
 
 
-### Change [48324a82022a647002bb3ff2962a5446ec729516](https://github.com/dominictd92/web_tool/commit/48324a82022a647002bb3ff2962a5446ec729516)
+### Date: 4/16/2024 
 
-Date: 4/16/2024 
+Change [48324a82022a647002bb3ff2962a5446ec729516](https://github.com/dominictd92/web_tool/commit/48324a82022a647002bb3ff2962a5446ec729516)
 
 Author: dominictd92
 
