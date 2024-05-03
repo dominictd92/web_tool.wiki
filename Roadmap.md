@@ -18,6 +18,10 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
   * Select object (table, list, etc) to create
   * Enter style and other attributes applied for the specific tab (table, tr, td, li, ul, etc)
   * Select where the text, links, sources go within the tags based on the columns
+* Create a new tool (Webchecker) - Verify different aspects of a website. Initial ideas:
+  * Verify all links (external and internal) are valid and provide 200 responses 
+  * Verify header/footer matches across the website (links/images within the headers/footers included)
+  * Verify that any file(s) [images/pdfs/etc listed in an excel file or directory] are linked somewhere within the website (similar to scrapping for the first instance of each file) 
 
 ## Long term
 
