@@ -33,6 +33,7 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 ## Webscrapper
 
 * Allow for an excel file of search terms to be used rather than a delimiter and allow for the delimiter to be searched by using '++'
+* Allow for only 1 page to be searched (would assist with checking for testing more than anything)
 * Options:
   * Sort results displayed and/or exported
   * Maintain history across uses until user clears it
