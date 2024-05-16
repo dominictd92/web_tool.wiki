@@ -32,7 +32,7 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 
 ## Webscrapper
 
-* Allow for an excel file of search terms to be used rather than a delimiter and allow for the delimiter to be searched
+* Allow for an excel file of search terms to be used rather than a delimiter and allow for the delimiter to be searched by using '++'
 * Options:
   * Sort results displayed and/or exported
   * Maintain history across uses until user clears it
@@ -57,11 +57,11 @@ This is a list of all upcoming updates and issues to be resolved. I will not be 
 ## Admin
 
 * Options: 
-  * Delete the log file on close/open
+  * Delete the log file on close/open (for configurations)
   * Start/Stop logging altogether (to be saved when reloading the application)
 
 # Issues 
 
-## Admin Tab
+## Tabs
 
-* Related to above, any tabs can still be over-scrolled (for lack of better words) when the window is expanded too much.  
+* Any tabs can be over-scrolled (for lack of better words) when the window is expanded too much. Mainly the admin tab, but if the window is expanded too much, the tab may no longer be at the top left of the window due to the configuration of Tkinter Canvas.
